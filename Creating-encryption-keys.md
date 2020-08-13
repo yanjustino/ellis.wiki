@@ -1,0 +1,1 @@
+The first step in using ellis is creating keys. You can create as many keys as you want. For that, each key must have a label. To create keys you will use the following command:
