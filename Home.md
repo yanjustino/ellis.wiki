@@ -16,12 +16,13 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
 |Actor     |Action   |Command   |Results   |
 |:--------:|---------|----------|----------|
 | 👩 | Creating encryption keys   |  `ellis keys -g <label>` | [🔑PEM] **private** - {🔑JWK} **public** |
-| 👩 | Store [🔑PEM]   | *** | *** |
-| 👩 | Send {🔑JWK} to 👨 | *** | receive {🔑JWK} |
+| 👩 | Store [🔑PEM]  |
+| 👩 | Send {🔑JWK} to 👨 |  |  |
 
 #### Bob's Workflow 
 |Actor     |Action   |Command   |Results   |
 |:--------:|---------|----------|----------|
+| 👨 | Recives {🔑JWK} from 👩 |  |  |
 | 👨 | Set a secret | `ellis set -k [jwk-file] "key" "value"` | 🔢 storage [🔒 secret] |
 | 👨 | List secrets | `ellis list -k [jwk-file]` | List of [🔒 secret]  |
 | 👨 | preview settings | `ellis view -k [jwk-file]` | 📄 preview the <label>.settings.json file  |
