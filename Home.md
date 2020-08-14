@@ -12,6 +12,7 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
 
 ### Using ellis 
 
+#### Alice's Workflow 
 <table>
     <thead>
         <tr>
@@ -24,25 +25,60 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
     <tbody>
         <tr>
             <td> 👩 </td>
-            <td>L3 Creating encryption keys</td>
-            <td>`ellis keys -g <label>`</td>
+            <td>Creating encryption keys</td>
+            <td> <code><strong>ellis keys -g [label]</strong></code> </td>
             <td>🔑[PEM] and 🔑{JWK}</td>
         </tr>
         <tr>
             <td> 👩 </td>
             <td colspan='3'>Store 🔑[PEM]</td>
         </tr>
+        <tr>
+            <td> 👩 </td>
+            <td colspan='3'>Send 🔑{JWK} to 👨</td>
+        </tr>
     </tbody>
 </table>
 
-#### Alice's Workflow 
-|Actor     |Action   |Command   |Results   |
-|:--------:|---------|----------|----------|
-| 👩 | Creating encryption keys   |  `ellis keys -g <label>` | [🔑PEM] **private** - {🔑JWK} **public** |
-| 👩 | Store [🔑PEM]  |
-| 👩 | Send {🔑JWK} to 👨 |  |  |
+
 
 #### Bob's Workflow 
+<table>
+    <thead>
+        <tr>
+            <th>Actor</th>
+            <th>Action</th>
+            <th>Command</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td> 👨 </td>
+            <td colspan='3'>Recives 🔑{JWK} from 👩</td>
+        </tr>
+        <tr>
+            <td> 👨 </td>
+            <td>Set a secret</td>
+            <td> <code><strong>ellis set -k [jwk-file] "key" "value"</strong></code> </td>
+            <td>store the [🔒 secret]</td>
+        </tr>
+        <tr>
+            <td> 👨 </td>
+            <td>List secrets</td>
+            <td> <code><strong>ellis list -k [jwk-file]</strong></code> </td>
+            <td>list of [🔒 secret]</td>
+        </tr>
+        <tr>
+            <td> 👨 </td>
+            <td>Preview secrets</td>
+            <td> <code><strong>ellis view-k [jwk-file]</strong></code> </td>
+            <td>preview [label].settings.json 📄[JSON] </td>
+        </tr>
+    </tbody>
+</table>
+
+
 |Actor     |Action   |Command   |Results   |
 |:--------:|---------|----------|----------|
 | 👨 | Recives {🔑JWK} from 👩 |  |  |
