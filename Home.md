@@ -3,7 +3,6 @@
 </p>
 
 # Welcome to the ellis wiki!
-Ellis is a simple secret encrypter. It uses de concept of public-key cryptography to produces encrypted data json file to using in application settings file in distincts environment. See how ellis do it:
-
+Ellis is a simple secret encrypter. It uses de concept of public-key cryptography to produces encrypted data json (JWK) file to using in application settings file.
 
 ## Menu
