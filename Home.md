@@ -14,9 +14,12 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
 
 |Actor     |Action   |Command   |Results   |
 |:--------:|---------|----------|----------|
-| 👩 | Creating encryption keys   |  `ellis keys -g <label>` | [🔑] **private key** (PEM) - {🔑} **public key** (JWK File) |
-| 👩 | Send private key to 👨 | *** | receive {🔑} **public** key |
-| 👨 | Set a secret | `ellis set -k [jwk-file.json] "key" "value"` | receive {🔑} **public** key |
+| 👩 | Creating encryption keys   |  `ellis keys -g <label>` | [🔑PEM] **private** - {🔑JWK} **public** |
+| 👩 | Send {🔑JWK} to 👨 | *** | receive {🔑JWK} |
+| 👨 | Set a secret | `ellis set -k [jwk-file] "key" "value"` | 🔢 storage [🔒 secret] |
+| 👨 | List secrets | `ellis list -k [jwk-file]` | List of [🔒 secret]  |
+| 👨 | preview settings | `ellis view -k [jwk-file]` | 📄 preview the <label>.settings.json file  |
+
 
 ```
 > ellis keys -g alice 
