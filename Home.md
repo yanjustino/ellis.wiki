@@ -24,16 +24,16 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
     </thead>
     <tbody>
         <tr>
-            <td> 👩 </td>
+            <td align='center'> 👩 </td>
             <td>Creating encryption keys</td>
             <td> <code><strong>ellis keys -g [label]</strong></code> </td>
             <td>🔑[PEM] and 🔑{JWK}</td>
         </tr>
-        <tr>
+        <tr align='center'>
             <td> 👩 </td>
             <td colspan='3'>Store 🔑[PEM]</td>
         </tr>
-        <tr>
+        <tr align='center'>
             <td> 👩 </td>
             <td colspan='3'>Send 🔑{JWK} to 👨</td>
         </tr>
@@ -54,25 +54,31 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
     </thead>
     <tbody>
         <tr>
-            <td> 👨 </td>
+            <td align='center'> 👨 </td>
             <td colspan='3'>Recives 🔑{JWK} from 👩</td>
         </tr>
         <tr>
-            <td> 👨 </td>
+            <td align='center'> 👨 </td>
             <td>Set a secret</td>
             <td> <code><strong>ellis set -k [jwk-file] "key" "value"</strong></code> </td>
             <td>store the [🔒 secret]</td>
         </tr>
         <tr>
-            <td> 👨 </td>
+            <td align='center'> 👨 </td>
             <td>List secrets</td>
             <td> <code><strong>ellis list -k [jwk-file]</strong></code> </td>
             <td>list of [🔒 secret]</td>
         </tr>
         <tr>
-            <td> 👨 </td>
+            <td align='center'> 👨 </td>
             <td>Preview secrets</td>
-            <td> <code><strong>ellis view-k [jwk-file]</strong></code> </td>
+            <td> <code><strong>ellis view -k [jwk-file]</strong></code> </td>
+            <td>preview [label].settings.json 📄[JSON] </td>
+        </tr>
+        <tr>
+            <td align='center'> 👨 </td>
+            <td>Create settings file</td>
+            <td> <code><strong>ellis eject -k [jwk-file]</strong></code> </td>
             <td>preview [label].settings.json 📄[JSON] </td>
         </tr>
     </tbody>
