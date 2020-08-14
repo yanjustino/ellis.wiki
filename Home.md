@@ -12,6 +12,29 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
 
 ### Using ellis 
 
+<table>
+    <thead>
+        <tr>
+            <th>Actor</th>
+            <th>Action</th>
+            <th>Command</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td> 👩 </td>
+            <td>L3 Creating encryption keys</td>
+            <td>`ellis keys -g <label>`</td>
+            <td>🔑[PEM] and 🔑{JWK}</td>
+        </tr>
+        <tr>
+            <td> 👩 </td>
+            <td colspan='3'>Store 🔑[PEM]</td>
+        </tr>
+    </tbody>
+</table>
+
 #### Alice's Workflow 
 |Actor     |Action   |Command   |Results   |
 |:--------:|---------|----------|----------|
