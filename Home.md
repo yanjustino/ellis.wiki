@@ -12,7 +12,7 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
 
 ### Using ellis 
 
-#### Alice's Workflow 
+#### Workflow 
 <table>
     <thead>
         <tr>
@@ -24,48 +24,22 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
     </thead>
     <tbody>
         <tr>
-            <td align='center'> 👩 </td>
-            <td>Creating encryption keys</td>
-            <td> <code><strong>ellis keys -g [label]</strong></code> </td>
-            <td>🔑[PEM] and 🔑{JWK}</td>
+            <td width='5%' align='center'> 👩 </td>
+            <td width='25%'>Creating encryption keys</td>
+            <td width='35%'><code><strong>ellis keys -g [label]</strong></code> </td>
+            <td width='35%'>Files 🔑[PEM] and 🔑{JWK}</td>
         </tr>
         <tr>
             <td align='center'> 👩 </td>
-            <td colspan='3'>Store 🔑[PEM]</td>
+            <td colspan='3' align='center'>Store 🔑[PEM]</td>
         </tr>
         <tr>
             <td align='center'> 👩 </td>
-            <td colspan='3'>Send 🔑{JWK} to 👨</td>
-        </tr>
-        <tr>
-            <td width='25%' align='center' colspan='4'> 👨 Bob's workflow </td>
-        </tr>
-        <tr>
-            <td align='center'> 👩 </td>
-            <td colspan='3'>Recives settings file 📄[JSON] from 👨 </td>
-        </tr>
-    </tbody>
-</table>
-
-
-
-#### Bob's Workflow 
-<table>
-    <thead>
-        <tr>
-            <th>Actor</th>
-            <th>Action</th>
-            <th>Command</th>
-            <th>Result</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td width='25%' align='center' colspan='4'> 👩 Alice´s workflow </td>
+            <td align='center' colspan='3'>Send 🔑{JWK} to 👨</td>
         </tr>
         <tr>
             <td align='center'> 👨 </td>
-            <td colspan='3'>Recives 🔑{JWK} from 👩</td>
+            <td align='center' colspan='3'>Recives 🔑{JWK} from 👩</td>
         </tr>
         <tr>
             <td align='center'> 👨 </td>
@@ -93,10 +67,11 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
         </tr>
         <tr>
             <td align='center'> 👨 </td>
-            <td colspan='3'>Send settings file 📄[JSON] to 👩</td>
+            <td align='center' colspan='3'>Send settings file 📄[JSON] to 👩</td>
         </tr>
         <tr>
-            <td width='25%' align='center' colspan='4'> 👩 Alice´s workflow </td>
+            <td align='center'> 👩 </td>
+            <td align='center' colspan='3'>Recives settings file 📄[JSON] from 👨 </td>
         </tr>
     </tbody>
 </table>
