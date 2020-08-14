@@ -81,18 +81,9 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
             <td> <code><strong>ellis eject -k [jwk-file]</strong></code> </td>
             <td>creates [label].settings.json 📄[JSON] </td>
         </tr>
+        <tr>
+            <td align='center'> 👨 </td>
+            <td colspan='3'>Send settings file 📄[JSON] to 👩</td>
+        </tr>
     </tbody>
 </table>
-
-
-|Actor     |Action   |Command   |Results   |
-|:--------:|---------|----------|----------|
-| 👨 | Recives {🔑JWK} from 👩 |  |  |
-| 👨 | Set a secret | `ellis set -k [jwk-file] "key" "value"` | 🔢 storage [🔒 secret] |
-| 👨 | List secrets | `ellis list -k [jwk-file]` | List of [🔒 secret]  |
-| 👨 | preview settings | `ellis view -k [jwk-file]` | 📄 preview the <label>.settings.json file  |
-
-
-```
-> ellis keys -g alice 
-```
