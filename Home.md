@@ -79,7 +79,7 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
             <td align='center'> 👨 </td>
             <td>Create settings file</td>
             <td> <code><strong>ellis eject -k [jwk-file]</strong></code> </td>
-            <td>preview [label].settings.json 📄[JSON] </td>
+            <td>creates [label].settings.json 📄[JSON] </td>
         </tr>
     </tbody>
 </table>
