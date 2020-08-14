@@ -1,5 +1,5 @@
 <p align="right">
-  <img height="300" src="https://raw.githubusercontent.com/yanjustino/ellis/master/assets/image.png">
+  <img width="33%" src="https://raw.githubusercontent.com/yanjustino/ellis/master/assets/image.png">
 </p>
 
 # Welcome to the ellis wiki!
@@ -29,13 +29,20 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
             <td> <code><strong>ellis keys -g [label]</strong></code> </td>
             <td>🔑[PEM] and 🔑{JWK}</td>
         </tr>
-        <tr align='center'>
-            <td> 👩 </td>
+        <tr>
+            <td align='center'> 👩 </td>
             <td colspan='3'>Store 🔑[PEM]</td>
         </tr>
-        <tr align='center'>
-            <td> 👩 </td>
+        <tr>
+            <td align='center'> 👩 </td>
             <td colspan='3'>Send 🔑{JWK} to 👨</td>
+        </tr>
+        <tr>
+            <td width='25%' align='center' colspan='4'> 👨 Bob's workflow </td>
+        </tr>
+        <tr>
+            <td align='center'> 👩 </td>
+            <td colspan='3'>Recives settings file 📄[JSON] from 👨 </td>
         </tr>
     </tbody>
 </table>
@@ -54,6 +61,9 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
     </thead>
     <tbody>
         <tr>
+            <td width='25%' align='center' colspan='4'> 👩 Alice´s workflow </td>
+        </tr>
+        <tr>
             <td align='center'> 👨 </td>
             <td colspan='3'>Recives 🔑{JWK} from 👩</td>
         </tr>
@@ -65,13 +75,13 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
         </tr>
         <tr>
             <td align='center'> 👨 </td>
-            <td>List secrets</td>
+            <td>List secrets ⚠️ </td>
             <td> <code><strong>ellis list -k [jwk-file]</strong></code> </td>
             <td>list of [🔒 secret]</td>
         </tr>
         <tr>
             <td align='center'> 👨 </td>
-            <td>Preview secrets</td>
+            <td>Preview secrets ⚠️ </td>
             <td> <code><strong>ellis view -k [jwk-file]</strong></code> </td>
             <td>preview [label].settings.json 📄[JSON] </td>
         </tr>
@@ -85,5 +95,10 @@ Download a [version](https://github.com/yanjustino/ellis/releases) of ellis on y
             <td align='center'> 👨 </td>
             <td colspan='3'>Send settings file 📄[JSON] to 👩</td>
         </tr>
+        <tr>
+            <td width='25%' align='center' colspan='4'> 👩 Alice´s workflow </td>
+        </tr>
     </tbody>
 </table>
+
+⚠️ optional command
